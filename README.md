@@ -1,16 +1,15 @@
 ## Hi there 👋
+# 안녕하세요, 이예찬입니다 👋
 
-<!--
-**lyechan/lyechan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+소프트웨어학과 3학년 | 백엔드 & AI 개발에 관심있는 개발자
 
-Here are some ideas to get you started:
+## 기술 스택
+- Language: Python, Java, C
+- 공부 중: React, FastAPI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 현재 목표
+- 포트폴리오 프로젝트 개발 중
+- 매일 알고리즘 1문제 풀기
+
+## 연락처
+- Email: eedd020128@gmail.com
